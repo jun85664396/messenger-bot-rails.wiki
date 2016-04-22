@@ -13,6 +13,7 @@
     config.validation_token = <VERIFY_TOKEN>
   end
   ```
+  [Subscribe the App to the Page](https://developers.facebook.com/docs/messenger-platform/quickstart#subscribe_app_page)
   
 3. Add the following to your `config/routes.rb`
   ```ruby
