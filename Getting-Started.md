@@ -28,11 +28,14 @@
     end
   
     def delivery(event, sender)
-      #BlahBlah
     end
   
     def postback(event, sender)
-      #BlahBlah
+      payload = event["postback"]["payload"]
+      case payload
+      when :something
+        #ex) process sender.reply({text: "button click event!"})
+      end
     end
   end
   ```
