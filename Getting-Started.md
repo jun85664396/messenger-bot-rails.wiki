@@ -40,3 +40,5 @@
     end
   end
   ```
+[Messenger Platform Reference](https://developers.facebook.com/docs/messenger-platform/implementation)
+[Messenger Platform Policy](https://developers.facebook.com/policy/#messengerplatform)
