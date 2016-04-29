@@ -29,6 +29,7 @@
     end
   
     def delivery(event, sender)
+      # ...stuff...
     end
   
     def postback(event, sender)
