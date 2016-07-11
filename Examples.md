@@ -158,5 +158,5 @@ sender.reply({
     }
   })
 ```
-
-[facebook reference](https://developers.facebook.com/docs/messenger-platform/send-api-reference#examples)
+ETC
+[facebook reference](https://developers.facebook.com/docs/messenger-platform/send-api-reference)
