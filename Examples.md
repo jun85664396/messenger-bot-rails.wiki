@@ -1,9 +1,9 @@
-####Text
+#### Text
 ```ruby
 sender.reply({ text: "Text!" })
 ```
 
-####Image
+#### Image
 ```ruby
 sender.reply({
     "attachment":{
@@ -15,7 +15,7 @@ sender.reply({
   })
 ```
 
-####Button Template
+#### Button Template
 ```ruby
 sender.reply({
     "attachment":{
@@ -40,7 +40,7 @@ sender.reply({
   })
 ```
 
-####Generic Template
+#### Generic Template
 
 ```ruby
 sender.reply({
@@ -99,7 +99,7 @@ sender.reply({
   })
 ```
 
-####Receipt Template
+#### Receipt Template
 ```ruby
 sender.reply({
     "attachment":{
